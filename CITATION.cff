@@ -5,6 +5,13 @@ type: dataset
 authors:
   - family-names: Almeida
     given-names: Gabriel Marchesan
+    website: https://www.marchesan.me/
 repository-code: https://github.com/gmalmeida/philosopher-quotes
 url: https://sagius.app
 license: CC-BY-4.0
+keywords:
+  - philosophy
+  - stoicism
+  - quotations
+  - public-domain
+  - multilingual

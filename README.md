@@ -63,3 +63,12 @@ corrected in part (October 2026: rows realigned to their English ids and the
 Portuguese rewritten in Brazilian Portuguese). They are not published human
 translations; check a row before quoting it. No other generated text
 (explanations, summaries) is included.
+
+## Explore on the web (source-checked hubs)
+
+- [Philosophers & curated quote pages](https://sagius.app/philosophers) — browse thinkers with source citations and translations.
+- [Practical guide to Stoicism](https://sagius.app/schools/stoicism) ([Deutsch](https://sagius.app/de/schools/stoicism)) — core principles, texts, and exercises.
+- [Quotes the Stoics never said](https://sagius.app/schools/stoicism/misattributed-quotes) ([Deutsch](https://sagius.app/de/schools/stoicism/misattributed-quotes)) — misattributed lines checked against public-domain translations.
+- [Famous quotes philosophers never said](https://sagius.app/never-said) ([Français](https://sagius.app/fr/never-said) · [Español](https://sagius.app/es/never-said)) — retired entries with primary-source notes.
+- [AI dialogue with Marcus Aurelius](https://sagius.app/talk/marcus-aurelius) — reflections clearly labeled as AI.
+- [About Sagius](https://sagius.app/story) · [App Store](https://apps.apple.com/app/id6760261050) · [LinkedIn](https://www.linkedin.com/company/sagius-app)
