@@ -15,6 +15,7 @@ elapsed on Jan 1 of the current year), with machine translations into
 French, Portuguese, German and Spanish. Row counts: en 4731, fr 4731, pt 4731, de 4731, es 4731.
 Source catalog: [Sagius](https://sagius.app).
 
+**Dataset page:** https://sagius.app/datasets/philosopher-quotes
 **Public URL:** https://github.com/gmalmeida/philosopher-quotes
 
 ## What's inside
